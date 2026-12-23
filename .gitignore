@@ -1,0 +1,6 @@
+/target/
+/logwash.exe
+*.log
+*.tmp
+*.bin
+/.codebuddy/
